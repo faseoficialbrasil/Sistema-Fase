@@ -71,4 +71,4 @@ Se desejar que eu adicione uma licença, indique qual (ex.: MIT, Apache-2.0) ou 
 
 ## Contato
 
-Para perguntas e parcerias: https://bit.ly/grupofase
+Para perguntas e parcerias: https://wa.me/5511951987669
